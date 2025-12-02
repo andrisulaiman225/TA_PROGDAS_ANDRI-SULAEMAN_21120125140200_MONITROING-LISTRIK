@@ -72,8 +72,8 @@ class App:
 
         # Tabel
         style = ttk.Style()
-        style.configure("Treeview.Heading", background="#4CAF50", foreground="white")  # header hijau
-        style.configure("Treeview", background="#e8ffe4", fieldbackground="#e8ffe4")    # isi hijau lembut
+        style.configure("Treeview.Heading", background="#4CAF50", foreground="black")  # header hijau
+        style.configure("Treeview", background="#e8ffe4", fieldbackground="#131312")    # isi hijau lembut
 
         self.tree = ttk.Treeview(root, columns=("nama", "daya", "durasi", "konsumsi"), show="headings")
         self.tree.pack(fill="both", expand=True, padx=10, pady=10)
